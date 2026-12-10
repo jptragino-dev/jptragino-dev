@@ -41,11 +41,15 @@ API REST de tarefas em Java 17 com Spring Boot, Spring Data JPA, validação e d
 - Computação em nuvem: AWS
 - Automação com Python
 
-## 📊 GitHub Stats
+## 📈 Destaques
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jptragino-dev&show_icons=true&theme=dark&title_color=ff334f&icon_color=ff334f&hide_border=true" />
-</p>
+| | |
+|---|---|
+| 🌐 **2 aplicações online** | [Nexus Workspace](https://nexus-workspace-4l8r.onrender.com) e [Cyber Defense AI](https://cyberdefenseai.pythonanywhere.com/) |
+| 🧪 **+80 testes automatizados** | pytest e JUnit 5 com MockMvc |
+| ⚙️ **CI em 3 projetos** | GitHub Actions rodando os testes a cada push |
+| 🐳 **Docker e PostgreSQL** | ambiente de produção do Nexus Workspace |
+| 🔐 **Segurança** | autenticação JWT, perfis de acesso, rate limiting e sessões isoladas |
 
 ## 📫 Contato
 
