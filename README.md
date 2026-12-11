@@ -5,11 +5,11 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Data Assistant** em transição para **Engenharia de Dados** e curso Análise e Desenvolvimento de Sistemas.
+Sou **Desenvolvedor Full Stack com foco em dados** e atuo hoje como **Data Assistant**. No dia a dia, trabalho com tratamento, organização e análise de dados; nos meus projetos, desenvolvo sistemas web completos com Python, FastAPI, Flask, SQL e JavaScript (e também Java com Spring Boot), incluindo integração com inteligência artificial.
 
-Construo aplicações back-end em Python e Java, com APIs REST, bancos relacionais, testes automatizados, Docker e CI. Meu foco agora é pipelines de dados, modelagem e computação em nuvem.
+🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas pelo Centro Universitário FAM (2026) · 🌎 Inglês intermediário (B2)
 
-Busco transformar problemas reais em soluções através da tecnologia, desenvolvendo projetos autorais e aprimorando continuamente meus conhecimentos.
+💼 Aberto a oportunidades como **Desenvolvedor Júnior (back-end/full stack)** ou na **área de Dados**.
 
 ## 🛠️ Tecnologias e ferramentas
 
