@@ -19,6 +19,13 @@ Sou **Desenvolvedor Full Stack com foco em dados** e atuo hoje como **Data Assis
 
 ## 🚀 Projetos em destaque
 
+### 💊 FairRx — Engenharia de Dados
+Pipeline que detecta possível sobrepreço em compras públicas de medicamentos, cruzando a API do Compras.gov.br com o teto de preços da CMED/Anvisa. Resolve o casamento entre fontes com descrições diferentes (princípio ativo, dose, forma e unidades por embalagem), classifica cada compra e carrega os resultados em PostgreSQL. Roda sozinho todo mês no GitHub Actions. Na primeira execução, analisou 10,6 mil compras e apontou 268 itens pagos 3x ou mais acima do mercado.
+
+Python · pandas · PostgreSQL · Docker · GitHub Actions · Streamlit · 67 testes
+
+[🔗 Repositório](https://github.com/jptragino-dev/fairrx) · [📄 Relatório mais recente](https://github.com/jptragino-dev/fairrx/blob/main/resultados/RELATORIO.md)
+
 ### Nexus Workspace
 Plataforma full stack de gestão financeira para coworkings: API REST com FastAPI e SQLAlchemy 2.0, autenticação JWT com perfis, migrations com Alembic, PostgreSQL, Docker, 60 testes automatizados e CI no GitHub Actions.
 
@@ -37,7 +44,7 @@ API REST de tarefas em Java 17 com Spring Boot, Spring Data JPA, validação e d
 ## 📚 Atualmente estudando
 
 - Engenharia de Dados: SQL avançado, modelagem e pipelines (ETL/ELT)
-- Pandas, Apache Airflow e Apache Spark
+- Apache Airflow, Apache Spark e dbt
 - Computação em nuvem: AWS
 - Automação com Python
 
@@ -45,10 +52,11 @@ API REST de tarefas em Java 17 com Spring Boot, Spring Data JPA, validação e d
 
 | | |
 |---|---|
+| 💊 **Pipeline de dados em produção** | [FairRx](https://github.com/jptragino-dev/fairrx) atualiza um relatório público todo mês |
 | 🌐 **2 aplicações online** | [Nexus Workspace](https://nexus-workspace-4l8r.onrender.com) e [Cyber Defense AI](https://cyberdefenseai.pythonanywhere.com/) |
-| 🧪 **+80 testes automatizados** | pytest e JUnit 5 com MockMvc |
-| ⚙️ **CI em 3 projetos** | GitHub Actions rodando os testes a cada push |
-| 🐳 **Docker e PostgreSQL** | ambiente de produção do Nexus Workspace |
+| 🧪 **+150 testes automatizados** | pytest e JUnit 5 com MockMvc |
+| ⚙️ **CI em 4 projetos** | GitHub Actions rodando os testes a cada push |
+| 🐳 **Docker e PostgreSQL** | Nexus Workspace e FairRx |
 | 🔐 **Segurança** | autenticação JWT, perfis de acesso, rate limiting e sessões isoladas |
 
 ## 📫 Contato
