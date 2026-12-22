@@ -26,6 +26,13 @@ Python · pandas · PostgreSQL · Docker · GitHub Actions · Streamlit · 67 te
 
 [🔗 Repositório](https://github.com/jptragino-dev/fairrx) · [📄 Relatório mais recente](https://github.com/jptragino-dev/fairrx/blob/main/resultados/RELATORIO.md)
 
+### 🪑 Chá de Cadeira — Análise e Modelagem de Dados
+Site que mostra quais voos mais atrasam no Brasil, por rota, companhia e horário. Modela 789 mil voos da ANAC em SQL com dbt e DuckDB, corrige os fusos horários e compara as companhias só na mesma rota e faixa de horário. Os dados são testados e atualizados todo mês pelo GitHub Actions. Entre os achados: voos das 4h atrasam 7% das vezes; os das 23h, 25%.
+
+SQL · dbt · DuckDB · Python · GitHub Actions · JavaScript · 12 testes de código e 12 de dados
+
+[🔗 Repositório](https://github.com/jptragino-dev/cha-de-cadeira) · [🌐 Abrir o site](https://jptragino-dev.github.io/cha-de-cadeira/)
+
 ### Nexus Workspace
 Plataforma full stack de gestão financeira para coworkings: API REST com FastAPI e SQLAlchemy 2.0, autenticação JWT com perfis, migrations com Alembic, PostgreSQL, Docker, 60 testes automatizados e CI no GitHub Actions.
 
@@ -52,10 +59,10 @@ API REST de tarefas em Java 17 com Spring Boot, Spring Data JPA, validação e d
 
 | | |
 |---|---|
-| 💊 **Pipeline de dados em produção** | [FairRx](https://github.com/jptragino-dev/fairrx) atualiza um relatório público todo mês |
+| 📊 **2 pipelines de dados em produção** | [FairRx](https://github.com/jptragino-dev/fairrx) e [Chá de Cadeira](https://github.com/jptragino-dev/cha-de-cadeira) se atualizam sozinhos todo mês |
 | 🌐 **2 aplicações online** | [Nexus Workspace](https://nexus-workspace-4l8r.onrender.com) e [Cyber Defense AI](https://cyberdefenseai.pythonanywhere.com/) |
 | 🧪 **+150 testes automatizados** | pytest e JUnit 5 com MockMvc |
-| ⚙️ **CI em 4 projetos** | GitHub Actions rodando os testes a cada push |
+| ⚙️ **CI em 5 projetos** | GitHub Actions rodando os testes a cada push |
 | 🐳 **Docker e PostgreSQL** | Nexus Workspace e FairRx |
 | 🔐 **Segurança** | autenticação JWT, perfis de acesso, rate limiting e sessões isoladas |
 
