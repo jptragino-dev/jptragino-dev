@@ -19,6 +19,13 @@ Sou **Desenvolvedor Full Stack com foco em dados** e atuo hoje como **Data Assis
 
 ## 🚀 Projetos em destaque
 
+### 🚌 Passa Quando? — Full Stack e Dados
+Site que compara o intervalo prometido dos ônibus de São Paulo com o tempo que eles levam, calcula que horas sair de casa e monta a reclamação com os números. O back-end transforma posições de GPS em passagens por ponto e descarta falhas de coleta. A demonstração usa linhas, pontos e intervalos oficiais da SPTrans, com ônibus simulados.
+
+Python · FastAPI · PostgreSQL · React · TypeScript · Docker · GitHub Actions · 28 testes
+
+[🔗 Repositório](https://github.com/jptragino-dev/passa-quando) · [🌐 Abrir a demonstração](https://jptragino-dev.github.io/passa-quando/)
+
 ### 💊 FairRx — Engenharia de Dados
 Pipeline que detecta possível sobrepreço em compras públicas de medicamentos, cruzando a API do Compras.gov.br com o teto de preços da CMED/Anvisa. Resolve o casamento entre fontes com descrições diferentes (princípio ativo, dose, forma e unidades por embalagem), classifica cada compra e carrega os resultados em PostgreSQL. Roda sozinho todo mês no GitHub Actions. Na primeira execução, analisou 10,6 mil compras e apontou 268 itens pagos 3x ou mais acima do mercado.
 
